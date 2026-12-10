@@ -20,7 +20,7 @@
  <div class="hd-bg" aria-hidden="true"></div>
  <div class="hd-inner">
   <a href="index.html" class="hd-left" aria-label="返回首页">
-    <div class="seal-stamp"><img src="assets/logo-ink.webp" alt="本草智答 · 浓墨本草错落排布、朱红智答小印与淡金螭龙衔尾飞白圆相" width="220" height="220" decoding="async" fetchpriority="high"></div>
+    <div class="seal-stamp"><img src="assets/logo-ink.webp" alt="本草智答 · 浓墨本草错落排布、朱红智答小印与淡金螭龙衔尾飞白圆相" width="180" height="180" decoding="async" fetchpriority="high"></div>
   </a>
   <svg class="hd-geese" viewBox="0 0 320 110" aria-hidden="true">
     <defs><g id="hdGoose" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15C10 6 19 4 28 10"/><path d="M28 10C37 4 46 6 54 15"/><path d="M26 10c1.5-2.5 3.5-3.5 6-3.5"/></g></defs>
@@ -31,11 +31,11 @@
     <use href="#hdGoose" transform="translate(55 56) scale(.5)" opacity=".42"/>
   </svg>
   <div class="hd-mid">
-    <div class="hd-slogan"><span class="hd-ai">AI</span> 小药童 · <b>六线知识 一问即答</b></div>
-    <div class="hd-slogan-sub">六线：经典 · 本草 · 名方 · 穴位 · 四时 · 体质 · 都能问小药童</div>
+    <div class="hd-slogan"><span class="hd-ai">AI</span> 小药童 · <b>岐黄经典导读</b></div>
+    <div class="hd-slogan-sub">以问带读，AI 伴你探秘经典、本草、名方、穴位与四时体质</div>
   </div>
   <div class="hd-right">
-    <img src="assets/mascot3d-pose.webp" alt="本草智答 · AI 小药童趴在案上双手托腮，望向屏幕外" height="150" decoding="async">
+    <img src="assets/mascot3d-pose.webp" alt="本草智答 · AI 小药童趴在案上双手托腮，望向屏幕外" height="136" decoding="async">
   </div>
  </div>
 </header>
@@ -46,45 +46,57 @@
   <a href="constitution.html" data-p="constitution">九种体质</a>
   <a href="chat.html" data-p="chat">本草问答</a>
   <a href="read.html" data-p="read">经典荐读</a>
-  <a href="herb.html" data-p="herb">本草名录</a>
-  <a href="formula.html" data-p="formula">名方要诀</a>
-  <a href="acupoint.html" data-p="acupoint">经络要穴</a>
-  <a href="seasons.html" data-p="seasons">四时调神</a>
-  <a href="album.html" data-p="album">本草图鉴</a>
-  <a href="game.html" data-p="game">百草试炼</a>
-  <a href="checkin.html" data-p="checkin">岐黄打卡</a>
+  <div class="nav-group" data-group="encyclopedia">
+   <button type="button" class="nav-group-btn" aria-haspopup="true" aria-expanded="false" onclick="toggleNavGroup(this)">📚 百科图谱<i>▾</i></button>
+   <div class="nav-menu"><a href="herb.html" data-p="herb">本草名录</a>
+    <a href="formula.html" data-p="formula">名方要诀</a>
+    <a href="acupoint.html" data-p="acupoint">经络要穴</a>
+    <a href="seasons.html" data-p="seasons">四时调神</a></div>
+  </div>
+  <div class="nav-group" data-group="challenge">
+   <button type="button" class="nav-group-btn" aria-haspopup="true" aria-expanded="false" onclick="toggleNavGroup(this)">🎮 互动挑战<i>▾</i></button>
+   <div class="nav-menu"><a href="game.html" data-p="game">岐黄试炼</a>
+    <a href="album.html" data-p="album">本草图鉴</a>
+    <a href="checkin.html" data-p="checkin">岐黄打卡</a></div>
+  </div>
  </div>
 </nav>
 <div class="wrap">
-<div class="promo-bar" aria-hidden="true"><div class="promo-inner"><span>📜 <b>本草智答</b> · AI 阅读推广与中医药文化传播<span class="sep">✦</span>AI 小药童陪你识体质 · 荐经典 · 普及经典、本草、名方、穴位、四时、体质六线知识，六线都能随时问<span class="sep">✦</span>二十部经典可点开阅读选段，知识竞赛混合出题考眼力更考学问<span class="sep">✦</span>答完竞赛领称号、发战帖，晒出你的岐黄战绩<span class="sep">✦</span>把千年岐黄读成日常</span><span>📜 <b>本草智答</b> · AI 阅读推广与中医药文化传播<span class="sep">✦</span>AI 小药童陪你识体质 · 荐经典 · 普及经典、本草、名方、穴位、四时、体质六线知识，六线都能随时问<span class="sep">✦</span>二十部经典可点开阅读选段，知识竞赛混合出题考眼力更考学问<span class="sep">✦</span>答完竞赛领称号、发战帖，晒出你的岐黄战绩<span class="sep">✦</span>把千年岐黄读成日常</span></div></div>
 <section class="page on" id="p-home">
   <div class="hero">
     <div class="card hero-main">
       <div class="watermark">答</div>
       <svg class="hero-cloud" viewBox="0 0 120 60" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M14 44c-6 0-10-4-10-9s4-9 9-9c1-7 7-12 14-12 6 0 11 4 13 9 6-1 11 3 12 8 1 6-4 13-12 13H14z" opacity=".85"/><path d="M30 44c2-4 6-6 10-5" opacity=".5"/><path d="M78 54c-4 0-7-3-7-6s3-6 6-6c1-4 4-7 9-7 4 0 7 2 8 5 4 0 7 3 7 6 1 4-3 8-8 8H78z" opacity=".6"/><path d="M92 54c1-2 3-4 5-3" opacity=".4"/></svg>
-      <div class="h-sub">—— 一部会对话的本草纲目 ——</div>
+      <div class="h-sub">AI 阅读推广 · 中医药文化传播</div>
       <h1>本草<em>智答</em></h1>
-      <p><b>六线知识，一问即答；识体质，按国标判定。</b>本站整理经典、本草、名方、穴位、四时、体质六线知识，每条都能交给 AI 小药童追问；体质辨识依据《中医体质分类与判定》ZYYXH/T157-2009，提供<b>完整版 60 题</b>与<b>快捷版 27 题</b>两份问卷，答完生成体质档案、经典荐读随即点亮契合书目。问卷为科普自测，非医疗诊断，确切判定以中医师四诊合参为准。</p>
+      <div class="hero-intro">
+        <h2 class="hi-title">让典籍可问，让岐黄相伴。</h2>
+        <p class="hi-desc">以二十部经典为底本，AI 小药童做你随叫随到的导读——问哪味本草、哪首方、哪条经络，它就翻经典答给你听；从一次提问，走进一本书。</p>
+        <ul class="hi-list">
+          <li><span class="hi-emoji">📖</span><span><b>读有门径：</b>二十部经典原文选段配白话译文，AI 小药童边读边讲，读完生成专属阅读路径。</span></li>
+          <li><span class="hi-emoji">💬</span><span><b>问有回应：</b>经典 · 本草 · 名方 · 穴位 · 四时 · 体质六线知识，随时追问 AI 小药童，随问随答、不解就问。</span></li>
+          <li><span class="hi-emoji">📏</span><span><b>答有依据：</b>本草、名方、穴位附典籍出处；体质测评依《中医体质分类与判定》（ZYYXH/T157-2009）判定，小药童答得有据可查。</span></li>
+        </ul>
+      </div>
       <div class="hero-stats">
-        <div><b id="hbStat">0</b><span>味本草</span></div>
-        <div><b id="fmStat">0</b><span>首名方</span></div>
-        <div><b id="acStat">0</b><span>处穴位</span></div>
-        <div><b>9</b><span>种体质</span></div>
-        <div><b id="bkStat">0</b><span>部经典</span></div>
-        <div class="hs-mine"><b id="alStat">0</b><span>已集图鉴</span></div>
-        <div class="hs-mine"><b id="ciStat">0</b><span>连续打卡</span></div>
+        <div class="hs-row">
+          <div><i class="hs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18M12 3v18M18 3v18"/><path d="M4.5 7.5h15M4.5 16.5h15"/></svg></i><b id="bkStat">0</b><span>部经典</span></div>
+          <div><i class="hs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-9 4-15 9-17-1 9-5 15-9 17z"/><path d="M12 21c0-7-3-12-8-13 0 7 3 12 8 13z"/></svg></i><b id="hbStat">0</b><span>味本草</span></div>
+          <div><i class="hs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></i><b id="fmStat">0</b><span>首名方</span></div>
+          <div><i class="hs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg></i><b id="acStat">0</b><span>处穴位</span></div>
+          <div><i class="hs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 12l5-5M12 3v2M21 12h-2M12 21v-2M3 12h2"/><circle cx="12" cy="12" r="1"/></svg></i><b>24</b><span>个节气</span></div>
+          <div><i class="hs-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a4.5 4.5 0 000 9 4.5 4.5 0 010 9"/><circle cx="12" cy="7.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="16.5" r="1.1"/></svg></i><b>9</b><span>种体质</span></div>
+        </div>
       </div>
       <div class="hero-actions">
         <div class="ha-main">
-          <button class="btn red" onclick="goQuiz('full')">答 27 题快捷版 · 开始识体质</button>
-          <button class="btn ghost" onclick="goQuizFull()">完整版 60 题（国标全条目）→</button>
+          <div class="ha-lead">
+            <span class="ha-hint">不知道从哪本经典读起？</span>
+            <button class="btn red" onclick="go('quiz')">✨ 测体质 · 获取专属荐读书单</button>
+          </div>
           <span class="phys-badge" id="physBadge" style="display:none" onclick="go('quiz')"></span>
         </div>
-        <div class="ha-sub">
-          <span class="ha-sub-label">接着了解 →</span>
-          <button class="btn ghost" onclick="go('read')">按体质荐经典 →</button>
-          <a class="btn ghost" style="text-decoration:none" href="constitution.html">九种体质通鉴 →</a>
-        </div>
+        <div class="ha-links"><a href="read.html">不测也行，直接翻翻经典</a><i>·</i><a href="profile.html">读完可生成名帖与证书</a></div>
       </div>
       <div class="season-bar">
         <b style="color:var(--gold);letter-spacing:2px">◈ 药童换肤 · 四季更衣</b>
@@ -93,13 +105,12 @@
         <button data-s="夏" onclick="setSeason('夏')">夏</button>
         <button data-s="秋" onclick="setSeason('秋')">秋</button>
         <button data-s="冬" onclick="setSeason('冬')">冬</button>
-        <span>初见是经典药童 · 点季名同步更衣换装，点药童即可互动 · 点「经典」复原</span>
         <a class="four-entry" href="seasons.html">◈ 四时调神 · 顺岁而养 →</a>
       </div>
     </div>
     <div class="seal-side">
       <div class="circle"></div><div class="circle c2"></div>
-      <div class="ring-taiji" aria-hidden="true"><i class="eye up"></i><i class="eye dn"></i></div>
+      <div class="ring-taiji" aria-hidden="true"></div>
       <span class="zi">岐黄薪火</span>
       <div class="mascot-bubble" id="mascotBubble"></div>
       <img class="side-mascot" id="mascot" data-skin="classic" src="assets/mascot-idle.webp" alt="本草智答 · AI小药童" title="点我互动" fetchpriority="high" decoding="async">
@@ -107,7 +118,7 @@
   </div>
   <div class="grid2">
     <div class="card daily" id="daily"></div>
-    <div class="card" id="termCard"></div>
+    <div class="card" id="termCard" onclick="location.href='seasons.html'" title="点击进入四时调神"></div>
   </div>
   <div class="home-grid">
     <div class="hg-head"><b>◈ 六线知识 · 一问即答</b><span>经典 · 本草 · 名方 · 穴位 · 四时 · 体质，一站直达，都能交给 AI 小药童追问</span><button class="btn ghost" onclick="askKB('六线知识分别是什么')">问小药童 · 六线总览 →</button></div>
@@ -122,7 +133,7 @@
       <div class="hg-group">工具与互动 · 辨识 / 问答 / 试炼 / 图鉴 / 打卡 / 追问</div>
       <a class="feat" data-p="quiz" href="quiz.html"><span class="hg-title"><span class="hg-ico">📝</span><b>体质辨识</b></span><span class="meta" data-meta="quiz">双版本问卷 · 国标判定标准</span></a>
       <a class="feat" data-p="chat" href="chat.html"><span class="hg-title"><span class="hg-ico">💬</span><b>本草问答</b></span><span class="meta" data-meta="chat">典籍语料 · 可追问详解</span></a>
-      <a class="feat" data-p="game" href="game.html"><span class="hg-title"><span class="hg-ico">🎯</span><b>百草试炼</b></span><span class="meta" data-meta="game">练习 20 题 · 竞赛 40 题</span></a>
+      <a class="feat" data-p="game" href="game.html"><span class="hg-title"><span class="hg-ico">⚔️</span><b>岐黄试炼</b></span><span class="meta" data-meta="game">练习 20 题 · 竞赛 40 题</span></a>
       <a class="feat" data-p="album" href="album.html"><span class="hg-title"><span class="hg-ico">🖼️</span><b>本草图鉴</b></span><span class="meta" data-meta="album">14 味工笔画像待点亮</span></a>
       <a class="feat" data-p="checkin" href="checkin.html"><span class="hg-title"><span class="hg-ico">📅</span><b>岐黄打卡</b></span><span class="meta" data-meta="checkin">每日一格 · 集满本草</span></a>
       <a class="feat" href="chat.html?q=%E5%85%AD%E7%BA%BF%E7%9F%A5%E8%AF%86%E5%88%86%E5%88%AB%E6%98%AF%E4%BB%80%E4%B9%88"><span class="hg-title"><span class="hg-ico">🤖</span><b>问小药童</b></span><span class="meta">六线皆可问 · 一问即答</span></a>
